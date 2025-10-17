@@ -1,0 +1,9 @@
+# Ignore caches and personal data
+.cache/
+Downloads/
+Games/
+.mozilla/
+.steam/
+.local/share/Trash/
+*.swp
+*.pid
